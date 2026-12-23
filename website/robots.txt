@@ -1,0 +1,6 @@
+# rumah16x60.mooncrust.my.id: rumah modern tropis 2 lantai di kavling 16 x 60 m karya Bagaskara Amukti Palapa
+# Profil pembuatnya: https://mooncrust.my.id/bagaskara
+User-agent: *
+Allow: /
+
+Sitemap: https://rumah16x60.mooncrust.my.id/sitemap.xml

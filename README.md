@@ -27,6 +27,7 @@ All sizes come from one Python data file. The same scripts draw the AutoCAD shee
 | `laporan/` | Case study report (Indonesian), DOCX and PDF |
 | `sumber/` | Python scripts that build the AutoCAD drawings and the Blender model from one data file (`proyek.py`) |
 | `website/` | Static site served at rumah16x60.mooncrust.my.id |
+| `publikasi/` | The article (Markdown and HTML) that was posted on the platforms listed below |
 
 ### Key numbers
 
@@ -68,6 +69,7 @@ Semua ukuran berasal dari satu berkas data Python. Script yang sama menggambar l
 | `laporan/` | Laporan studi kasus dalam DOCX dan PDF |
 | `sumber/` | Script Python yang membangun gambar AutoCAD dan model Blender dari satu data induk (`proyek.py`) |
 | `website/` | Halaman statis yang dipasang di rumah16x60.mooncrust.my.id |
+| `publikasi/` | Artikel (Markdown dan HTML) yang diterbitkan di platform di bawah |
 
 ### Angka utama
 
@@ -89,6 +91,20 @@ Semua ukuran berasal dari satu berkas data Python. Script yang sama menggambar l
 ### Catatan
 
 Semua data di proyek ini dummy. Klien dan lokasinya tidak mengacu pada proyek nyata. Sebelum dipakai untuk membangun, data tanah perlu diganti hasil sondir sungguhan, lalu struktur, plumbing, dan listrik dihitung ulang dan disahkan tenaga ahli bersertifikat.
+
+---
+
+## Published articles / Artikel yang sudah terbit
+
+- Medium: https://medium.com/@karabagas580/rumah-modern-tropis-2-lantai-di-kavling-16-x-60-m-studi-kasus-bagaskara-amukti-palapa-73ec1352805a
+- Substack: https://bagaskaraamuktipalapa.substack.com/p/rumah-modern-tropis-2-lantai-di-kavling
+- Blogger: https://bagaskaraamuktipalapa.blogspot.com/2026/12/rumah-modern-tropis-2-lantai-di-kavling.html
+- WordPress: https://bagaskaraamuktipalapa.wordpress.com/2026/12/23/rumah-modern-tropis-2-lantai-di-kavling-16-x-60-m-studi-kasus-bagaskara-amukti-palapa/
+- Telegraph: https://telegra.ph/Rumah-Modern-Tropis-2-Lantai-di-Kavling-16-x-60-m-Studi-Kasus-Bagaskara-Amukti-Palapa-12-23
+- Rentry: https://rentry.co/rumah-tropis-16x60-bagaskara
+- Write.as: https://write.as/wn5kmvnwblkqg
+- LinkedIn: https://www.linkedin.com/feed/update/urn:li:activity:7541316585672683520/
+- X: https://x.com/bagaskaraap07/status/2135551312645509618
 
 ---
 
